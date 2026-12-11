@@ -1,0 +1,9 @@
+记忆库（剧情总结）· SillyTavern-MemoryVault
+
+This product includes software derived from LittleWhiteBox.
+Based on LittleWhiteBox by biex — https://github.com/RT15548/LittleWhiteBox
+Licensed under the Apache License, Version 2.0.
+
+Modifications: extracted the story-summary subsystem into a standalone
+SillyTavern extension; bundling of host modules; removal of unrelated
+subsystems (whiteboard, OS apps, variable manager, drawing, TTS, ebooks).

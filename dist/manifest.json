@@ -1,0 +1,167 @@
+{
+  "buildId": "7f2fd9aa378b7efe869e",
+  "entries": {
+    "apps/story-summary": {
+      "file": "apps/story-summary-UX_tX5A5.js",
+      "css": [
+        "assets/settings-ui-BTCFlfxm.css"
+      ]
+    }
+  },
+  "resources": {
+    "apps/story-summary-UX_tX5A5.js": {
+      "imports": [
+        "shared/relation-graph-1ww8G_fH.js",
+        "shared/identifier-BmY7aKNz.js",
+        "shared/error-guidance-Cpmi65bN.js",
+        "shared/provider-resolution-C4iAYOxC.js",
+        "shared/settings-panel-DuefwoMv.js",
+        "shared/settings-markup-DdMJl2lY.js",
+        "shared/settings-ui-DS5pX5pB.js",
+        "shared/message-markdown-BtMeLxZ9.js"
+      ],
+      "dynamicImports": [],
+      "css": [
+        "assets/settings-ui-BTCFlfxm.css"
+      ]
+    },
+    "shared/client-DE27Yn-6.js": {
+      "imports": [
+        "shared/host-request-headers-B0Lsctxz.js",
+        "shared/reasoning-capabilities-B9vaIZSw.js"
+      ],
+      "dynamicImports": [],
+      "css": []
+    },
+    "shared/constants-RJ4jNr01.js": {
+      "imports": [],
+      "dynamicImports": [],
+      "css": []
+    },
+    "shared/copy-BnN6brqa.js": {
+      "imports": [
+        "shared/identity-5HfkUKqx.js"
+      ],
+      "dynamicImports": [],
+      "css": []
+    },
+    "shared/error-guidance-Cpmi65bN.js": {
+      "imports": [],
+      "dynamicImports": [],
+      "css": []
+    },
+    "shared/host-request-headers-B0Lsctxz.js": {
+      "imports": [],
+      "dynamicImports": [],
+      "css": []
+    },
+    "shared/identifier-BmY7aKNz.js": {
+      "imports": [],
+      "dynamicImports": [],
+      "css": []
+    },
+    "shared/identity-5HfkUKqx.js": {
+      "imports": [],
+      "dynamicImports": [],
+      "css": []
+    },
+    "shared/installation-S-HFMGPj.js": {
+      "imports": [
+        "shared/constants-RJ4jNr01.js",
+        "shared/identity-5HfkUKqx.js",
+        "shared/copy-BnN6brqa.js"
+      ],
+      "dynamicImports": [],
+      "css": []
+    },
+    "shared/markdown-it-CnQ4poDy.js": {
+      "imports": [
+        "shared/rolldown-runtime-W-g5d7YK.js"
+      ],
+      "dynamicImports": [],
+      "css": []
+    },
+    "shared/message-markdown-BtMeLxZ9.js": {
+      "imports": [
+        "shared/markdown-it-CnQ4poDy.js"
+      ],
+      "dynamicImports": [],
+      "css": []
+    },
+    "shared/model-DYqdhcqN.js": {
+      "imports": [
+        "shared/provider-resolution-C4iAYOxC.js"
+      ],
+      "dynamicImports": [],
+      "css": []
+    },
+    "shared/preload-helper-BdDHxvum.js": {
+      "imports": [],
+      "dynamicImports": [],
+      "css": []
+    },
+    "shared/provider-resolution-C4iAYOxC.js": {
+      "imports": [
+        "shared/rolldown-runtime-W-g5d7YK.js",
+        "shared/identity-5HfkUKqx.js",
+        "shared/reasoning-capabilities-B9vaIZSw.js"
+      ],
+      "dynamicImports": [],
+      "css": []
+    },
+    "shared/reasoning-capabilities-B9vaIZSw.js": {
+      "imports": [],
+      "dynamicImports": [],
+      "css": []
+    },
+    "shared/relation-graph-1ww8G_fH.js": {
+      "imports": [
+        "shared/js-sha256-CjrkMIxL.js"
+      ],
+      "dynamicImports": [],
+      "css": []
+    },
+    "shared/rolldown-runtime-W-g5d7YK.js": {
+      "imports": [],
+      "dynamicImports": [],
+      "css": []
+    },
+    "shared/settings-markup-DdMJl2lY.js": {
+      "imports": [
+        "shared/constants-RJ4jNr01.js",
+        "shared/provider-resolution-C4iAYOxC.js",
+        "shared/installation-S-HFMGPj.js"
+      ],
+      "dynamicImports": [],
+      "css": []
+    },
+    "shared/settings-panel-DuefwoMv.js": {
+      "imports": [
+        "shared/rolldown-runtime-W-g5d7YK.js",
+        "shared/preload-helper-BdDHxvum.js",
+        "shared/provider-resolution-C4iAYOxC.js",
+        "shared/reasoning-capabilities-B9vaIZSw.js",
+        "shared/client-DE27Yn-6.js",
+        "shared/settings-markup-DdMJl2lY.js"
+      ],
+      "dynamicImports": [
+        "shared/google-vertex-CJmYXQSk.js"
+      ],
+      "css": []
+    },
+    "shared/settings-ui-DS5pX5pB.js": {
+      "imports": [
+        "shared/identifier-BmY7aKNz.js",
+        "shared/provider-resolution-C4iAYOxC.js",
+        "shared/reasoning-capabilities-B9vaIZSw.js",
+        "shared/model-DYqdhcqN.js",
+        "shared/settings-markup-DdMJl2lY.js"
+      ],
+      "dynamicImports": [],
+      "css": [
+        "assets/settings-ui-BTCFlfxm.css"
+      ]
+    }
+  },
+  "pages": {}
+}
