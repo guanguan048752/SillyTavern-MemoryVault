@@ -1,0 +1,12 @@
+{
+    "display_name": "记忆库 MemoryVault",
+    "loading_order": 120,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "guanguan048752",
+    "version": "0.1.0",
+    "homePage": "https://github.com/guanguan048752/SillyTavern-MemoryVault",
+    "auto_update": false
+}
